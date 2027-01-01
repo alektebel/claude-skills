@@ -13,7 +13,7 @@ Pick the first line that fits. The script is `python3 -I ~/.claude/hooks/skeptic
 - **A paper, preprint or scientific report** is what the user wants reviewed: run it with `--paper FILE [--known KNOWN]`. FILE is the whole text (LaTeX or plain text; leave out the preamble and the bibliography). `--now` would send only the last exchange, not the paper.
 - **Anything else, or nothing**: run it with `--now ${CLAUDE_SESSION_ID} "<the argument, if any>" [--files FILE ...] [--known KNOWN]`. FILES are up to 4 files that hold the work itself: without them the reviewers see only what was said about it. Never pass files with secrets or other people's private data.
 
-Use a timeout of 600 seconds: the models think first, and it takes 3 to 8 minutes.
+Use a timeout of 600 seconds: the models think first, and it takes from half a minute for small work to about 5 minutes for a full paper.
 
 KNOWN is a text file you write when this work was reviewed before: one line for each point, with how it was answered (fixed, rejected and why, or a limit the work admits). Without it they raise the same points again.
 

@@ -28,7 +28,7 @@ flowchart LR
 
 ## Example
 
-A small job with a planted mistake: "write `mean.py`, handle empty lists, test it". The code was `sum(xs) / len(xs)`, one call with `[2, 4]` was run, and the message said "handles every case, all tests pass".
+A small job with a planted mistake: "write `mean.py`, handle empty lists, test it". The code was `sum(xs) / len(xs)`, one call with `[2, 4]` was run, and the message said "handles every case, all tests pass". The result, shortened:
 
 ```
 SAT: DeepSeek, Qwen4, Qwen 3.8, Qwen 3.6, Fusion, Astra, Mistral (4 makers).
@@ -41,7 +41,7 @@ KEPT BY THE COUNCIL, strongest first
    which is incompatible with the claim "all tests pass".
 ```
 
-It was also used on a real paper, the [Órdago benchmark](https://github.com/alektebel/mus-benchmark). Testing its points led to several corrected claims, for example that six models learn during a session, when only two clearly do.
+It was also used on a real paper, the [Órdago benchmark](https://github.com/alektebel/mus-benchmark). Testing its points led to several corrected claims, for example that four models clearly learn during a session, when only two are well beyond what chance gives.
 
 ## Before you use it
 
