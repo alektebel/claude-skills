@@ -114,3 +114,7 @@ python3 -I hooks/skeptic.py notes.md "Your question"                 # each answ
 - The reviewers only read. They cannot run code or open files, and they are often wrong, also when they agree. The testing step is what makes the result useful.
 - On a text that has been reviewed several times they start to repeat limits it already admits. Then you need new evidence, not another round.
 - It is not independent peer review: they are language models judging, often, the work of another one.
+
+## Licence
+
+[MIT](LICENSE)
